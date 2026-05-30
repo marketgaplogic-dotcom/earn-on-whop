@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earn on Whop in 2 Days — The Fast Track Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:       #faf8f4;
+    --surface:  #f3efe8;
+    --card:     #ffffff;
+    --border:   #e4ddd2;
+    --accent:   #2e6b4f;
+    --accent2:  #b5611a;
+    --accent3:  #2a5298;
+    --text:     #1e1a14;
+    --muted:    #7a7060;
+    --danger:   #b83232;
+    --tag-bg:   #e8f2ec;
+    --tag-col:  #2e6b4f;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15.5px;
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  /* ── TOP BAR ── */
+  .topbar {
+    background: var(--accent);
+    color: #fff;
+    text-align: center;
+    padding: 11px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 94vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 28px 70px;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 70% 60% at 50% 40%, rgba(46,107,79,0.07) 0%, transparent 70%),
+      var(--bg);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--tag-bg);
+    border: 1px solid rgba(46,107,79,0.25);
+    color: var(--accent);
+    padding: 6px 18px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    margin-bottom: 36px;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .badge-dot {
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2.2s infinite;
+  }
+
+  @keyframes pulse {
+    0%,100% { opacity:1; transform:scale(1); }
+    50%      { opacity:0.35; transform:scale(0.75); }
+  }
+
+  .hero-title {
+    font-family: 'Lora', serif;
+    font-size: clamp(40px, 7.5vw, 82px);
+    font-weight: 700;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    margin-bottom: 22px;
+    animation: fadeUp 0.65s 0.1s ease both;
+  }
+
+  .hero-title .highlight { color: var(--accent); }
+  .hero-title .italic {
+    font-style: italic;
+    color: var(--accent2);
+    font-weight: 400;
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 500px;
+    margin: 0 auto 52px;
+    font-weight: 400;
+    line-height: 1.7;
+    animation: fadeUp 0.65s 0.2s ease both;
+  }
+
+  .hero-cta {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: 14.5px;
+    letter-spacing: 0.04em;
+    padding: 15px 38px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    animation: fadeUp 0.65s 0.3s ease both;
+  }
+
+  .hero-cta:hover {
+    background: #235840;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(46,107,79,0.22);
+  }
+
+  /* ── LAYOUT ── */
+  section {
+    padding: 76px 28px;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-family: 'Lora', serif;
+    font-size: clamp(26px, 3.8vw, 42px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    margin-bottom: 14px;
+    color: var(--text);
+  }
+
+  .lead {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 580px;
+    margin-bottom: 48px;
+    line-height: 1.75;
+  }
+
+  hr.divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 0;
+  }
+
+  /* ── CARDS ── */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 36px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px 24px;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  .card.visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.45s ease, transform 0.45s ease, border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .card:hover {
+    border-color: var(--accent);
+    box-shadow: 0 4px 20px rgba(46,107,79,0.1);
+    transform: translateY(-3px);
+  }
+
+  .card-num {
+    font-family: 'Lora', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 10px;
+    opacity: 0.6;
+  }
+
+  .card h3 {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+
+  .card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* ── TIMELINE ── */
+  .timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 25px;
+    top: 8px;
+    bottom: 48px;
+    width: 1.5px;
+    background: linear-gradient(to bottom, var(--accent), rgba(46,107,79,0.15));
+  }
+
+  .tl-item {
+    display: flex;
+    gap: 28px;
+    padding: 0 0 44px;
+    opacity: 0;
+    transform: translateX(-16px);
+  }
+
+  .tl-item.visible {
+    opacity: 1;
+    transform: translateX(0);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+
+  .tl-dot {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    background: var(--card);
+    border: 1.5px solid var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--accent);
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+
+  .tl-content {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 26px;
+    flex: 1;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .tl-content:hover {
+    border-color: rgba(46,107,79,0.4);
+    box-shadow: 0 3px 16px rgba(46,107,79,0.08);
+  }
+
+  .tl-tag {
+    display: inline-block;
+    background: var(--tag-bg);
+    color: var(--tag-col);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 100px;
+    margin-bottom: 10px;
+  }
+
+  .tl-tag.amber {
+    background: #fdf0e4;
+    color: var(--accent2);
+  }
+
+  .tl-content h3 {
+    font-family: 'Lora', serif;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+
+  .tl-content p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.8;
+  }
+
+  .tl-content strong { color: var(--text); font-weight: 600; }
+
+  /* ── CHECKLIST ── */
+  .checklist {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-size: 14.5px;
+    color: var(--muted);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    opacity: 0;
+    transform: translateX(16px);
+  }
+
+  .check-item.visible {
+    opacity: 1;
+    transform: translateX(0);
+    transition: opacity 0.4s ease, transform 0.4s ease, border-color 0.2s, box-shadow 0.2s;
+  }
+
+  .check-item:hover {
+    border-color: rgba(46,107,79,0.35);
+    box-shadow: 0 2px 12px rgba(46,107,79,0.07);
+  }
+
+  .check-icon {
+    width: 22px;
+    height: 22px;
+    background: var(--tag-bg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .check-item strong { color: var(--text); font-weight: 600; }
+
+  /* ── INCOME TABLE ── */
+  .income-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 32px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+
+  .income-table th {
+    background: var(--surface);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 13px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .income-table td {
+    padding: 15px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+  }
+
+  .income-table tr:last-child td { border-bottom: none; }
+  .income-table td:first-child { color: var(--text); font-weight: 500; }
+  .income-table td.green { color: var(--accent); font-weight: 600; }
+  .income-table td.amber { color: var(--accent2); font-weight: 600; }
+
+  /* ── INFO BOXES ── */
+  .tip-box {
+    background: #eef5f1;
+    border: 1px solid rgba(46,107,79,0.2);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 22px 26px;
+    margin-top: 28px;
+  }
+
+  .tip-box h4 {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+
+  .tip-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .tip-box li {
+    font-size: 14px;
+    color: var(--muted);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .tip-box li::before {
+    content: '–';
+    color: var(--accent);
+    flex-shrink: 0;
+    font-weight: 700;
+  }
+
+  .warn-box {
+    background: #fdf4f4;
+    border: 1px solid rgba(184,50,50,0.18);
+    border-left: 3px solid var(--danger);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-top: 18px;
+  }
+
+  .warn-box h4 {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--danger);
+    margin-bottom: 6px;
+  }
+
+  .warn-box p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.75;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .timeline::before { left: 18px; }
+    .tl-dot { width: 38px; height: 38px; font-size: 14px; }
+    .income-table th, .income-table td { padding: 10px 12px; font-size: 13px; }
+    .cards { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  Step-by-step guide — Start earning on Whop this week
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="badge">
+    <span class="badge-dot"></span>
+    Beginner's Playbook
+  </div>
+
+  <h1 class="hero-title">
+    Earn on<br>
+    <span class="highlight">Whop</span> in<br>
+    <span class="italic">2 Days</span>
+  </h1>
+
+  <p class="hero-sub">
+    No audience. No prior experience. No product yet. This guide walks you through exactly what to do, step by step, to set up and make your first sale on Whop in 48 hours.
+  </p>
+
+  <a href="#start" class="hero-cta">Read the Guide</a>
+</section>
+
+<hr class="divider">
+
+<!-- WHAT IS WHOP -->
+<section id="start">
+  <div class="section-label">Introduction</div>
+  <h2>What is Whop, and Why it Works</h2>
+  <p class="lead">Whop is the leading platform to sell digital products, communities, courses, and software. Millions of buyers browse Whop every month — and getting set up takes less than a day.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-num">01</div>
+      <h3>Built-in Marketplace</h3>
+      <p>Whop brings buyers to you. There is a real audience already searching for digital products, so you do not need to run paid ads on day one.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <h3>Instant Payouts</h3>
+      <p>Get paid to your bank account or crypto wallet quickly. No waiting 30 days like other platforms make you do.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <h3>No Tech Skills Needed</h3>
+      <p>Set up your product page in minutes. Whop handles hosting, payment processing, and delivery automatically.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <h3>Global Reach</h3>
+      <p>Sell to anyone in the world. Digital products are delivered instantly, which means you can make money around the clock.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- 48-HOUR ROADMAP -->
+<section>
+  <div class="section-label">The 48-Hour Plan</div>
+  <h2>Your Exact Two-Day Roadmap</h2>
+  <p class="lead">Follow these steps in order. Each one takes under two hours. Do not skip ahead.</p>
+
+  <div class="timeline">
+
+    <div class="tl-item">
+      <div class="tl-dot">1</div>
+      <div class="tl-content">
+        <span class="tl-tag">Day 1 — Hour 0 to 1</span>
+        <h3>Create Your Whop Account</h3>
+        <p>Go to whop.com and sign up as a seller. Pick a simple, memorable name for your store. Verify your email and connect your payout method — Stripe, PayPal, or crypto all work. This takes about 20 minutes. Do not overthink your store name; you can change it later.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">2</div>
+      <div class="tl-content">
+        <span class="tl-tag">Day 1 — Hour 1 to 3</span>
+        <h3>Pick One Product to Sell</h3>
+        <p>Choose one product and stick with it. The best options for beginners are <strong>PDF guides, prompt packs, Notion templates, Canva bundles, short video tutorials, or access to a private community.</strong> The quickest to create are a PDF guide or a Notion template — you can have one ready in under two hours using free tools.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">3</div>
+      <div class="tl-content">
+        <span class="tl-tag">Day 1 — Hour 3 to 5</span>
+        <h3>Create the Product</h3>
+        <p>Use Canva for PDFs, Notion for templates, or Loom to record a short tutorial video. Keep it focused — a tight 7-page guide that solves one real problem beats a 100-page document full of filler every time. Good topic examples: "How to land your first freelance client in a week" or "10 ChatGPT prompts that save you 5 hours daily."</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">4</div>
+      <div class="tl-content">
+        <span class="tl-tag">Day 1 — Hour 5 to 7</span>
+        <h3>Set Up Your Whop Listing</h3>
+        <p>Open your Whop dashboard and click Create Product. Write a <strong>clear, benefit-driven title</strong>, a short description of 3 to 5 sentences explaining what buyers get and why it matters. Upload a clean cover image — Canva has free templates that work well. Set your price, upload your file, and hit publish.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">5</div>
+      <div class="tl-content">
+        <span class="tl-tag">Day 2 — Morning</span>
+        <h3>Promote for Free</h3>
+        <p>Most beginners publish a product and wait. That is the mistake. Go where your buyers already spend time. Share in <strong>Reddit communities, Facebook Groups, Twitter, TikTok, Discord servers, and Telegram channels</strong> that match your niche. Focus on adding genuine value first, then mention your product naturally. Even three to five posts in the right places can bring your first sale.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">6</div>
+      <div class="tl-content">
+        <span class="tl-tag">Day 2 — Afternoon</span>
+        <h3>Get Your First Reviews</h3>
+        <p>Message three to five people in your niche and offer the product free in exchange for an honest review. Even one or two reviews on your Whop listing significantly increases trust and conversion rate. Use the feedback to sharpen your description as well.</p>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot">7</div>
+      <div class="tl-content">
+        <span class="tl-tag amber">Day 2 — Evening</span>
+        <h3>You Are Live. Now Keep Going.</h3>
+        <p>By the end of Day 2 you should have a live listing, a couple of reviews, and incoming traffic from your promotion. If you made a sale, well done. If not, continue promoting for another two to three days before changing anything. Most beginner sellers on Whop see their first sale within three to seven days of consistent effort.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PRODUCT IDEAS -->
+<section>
+  <div class="section-label">Product Ideas</div>
+  <h2>What to Sell on Whop Right Now</h2>
+  <p class="lead">These product types convert well and take very little time to create as a first product.</p>
+
+  <div class="checklist">
+    <div class="check-item">
+      <div class="check-icon">+</div>
+      <div><strong>AI Prompt Packs</strong> — Collections of ChatGPT or Midjourney prompts built around a specific use case. Easy to assemble, high perceived value. Price range: $5 to $30.</div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon">+</div>
+      <div><strong>Notion Templates</strong> — Business trackers, content calendars, budget sheets, habit trackers. Duplicate your Notion page and sell the link. Price range: $5 to $50.</div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon">+</div>
+      <div><strong>Mini PDF Guides</strong> — Five to fifteen pages on how to do one specific thing well. Think of it like a condensed tutorial on a practical skill. Price range: $3 to $20.</div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon">+</div>
+      <div><strong>Canva Template Bundles</strong> — Social media posts, resumes, logos, pitch decks. Package twenty to fifty templates together for more perceived value. Price range: $10 to $40.</div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon">+</div>
+      <div><strong>Private Community Access</strong> — Charge a monthly fee for access to a niche Discord server. Even twenty members at five dollars per month creates a steady recurring income. Price range: $5 per month and up.</div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon">+</div>
+      <div><strong>Short Video Courses</strong> — Record five to ten short Loom videos teaching a useful skill. Upload directly to Whop. No editing required. Price range: $15 to $97.</div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- INCOME TABLE -->
+<section>
+  <div class="section-label">Income Examples</div>
+  <h2>What You Could Realistically Earn</h2>
+  <p class="lead">These are conservative, real-world estimates for complete beginners with no existing audience.</p>
+
+  <table class="income-table">
+    <thead>
+      <tr>
+        <th>Product Type</th>
+        <th>Price</th>
+        <th>Sales per Month</th>
+        <th>Monthly Income</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>PDF Mini Guide</td>
+        <td>$5</td>
+        <td>20 sales</td>
+        <td class="green">$100</td>
+      </tr>
+      <tr>
+        <td>Prompt Pack</td>
+        <td>$10</td>
+        <td>25 sales</td>
+        <td class="green">$250</td>
+      </tr>
+      <tr>
+        <td>Notion Template</td>
+        <td>$15</td>
+        <td>30 sales</td>
+        <td class="amber">$450</td>
+      </tr>
+      <tr>
+        <td>Canva Bundle</td>
+        <td>$20</td>
+        <td>20 sales</td>
+        <td class="amber">$400</td>
+      </tr>
+      <tr>
+        <td>Discord Community</td>
+        <td>$9 / mo</td>
+        <td>30 members</td>
+        <td class="amber">$270 recurring</td>
+      </tr>
+      <tr>
+        <td>Short Video Course</td>
+        <td>$47</td>
+        <td>10 sales</td>
+        <td class="amber">$470</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tip-box">
+    <h4>Ways to earn more over time</h4>
+    <ul>
+      <li>Bundle two or three related products and charge more than the sum of their parts</li>
+      <li>Pair a one-time product with a recurring monthly community for ongoing income</li>
+      <li>Enable Whop's affiliate program so other people promote your product for a commission</li>
+      <li>Update your product every few months and let buyers know — it encourages reviews</li>
+      <li>Mention your other Whop listings at the end of each product you deliver</li>
+    </ul>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- MISTAKES TO AVOID -->
+<section>
+  <div class="section-label">Common Mistakes</div>
+  <h2>Five Mistakes That Slow New Sellers Down</h2>
+
+  <div class="warn-box">
+    <h4>Waiting until everything feels "ready"</h4>
+    <p>Your first product does not need to be perfect. Launching something good quickly, then improving it based on real feedback, beats spending weeks perfecting something no one has seen yet.</p>
+  </div>
+
+  <div class="warn-box">
+    <h4>Pricing too low out of fear</h4>
+    <p>Charging $1 or $2 does not bring more sales — it signals to buyers that the product has no real value. Start at $5 as a minimum, even for your very first product.</p>
+  </div>
+
+  <div class="warn-box">
+    <h4>Skipping the cover image</h4>
+    <p>Your cover image is the single biggest factor in whether someone clicks your listing on the Whop marketplace. Spend half an hour on a clean, professional design in Canva. It is completely free.</p>
+  </div>
+
+  <div class="warn-box">
+    <h4>Relying only on Whop's built-in traffic</h4>
+    <p>Whop will bring organic traffic over time, but in your first week you need to do the promoting yourself. Post in communities. Send direct messages. Share on social media. Do not sit and wait.</p>
+  </div>
+
+  <div class="warn-box">
+    <h4>Quitting after three days without a sale</h4>
+    <p>Most beginner sellers on Whop make their first sale within five to fourteen days. If you stop after three days and no sale has come in, you will never know what was possible. Consistency matters more than any single tactic.</p>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- FREE TOOLS -->
+<section>
+  <div class="section-label">Free Tools</div>
+  <h2>The Only Tools You Actually Need</h2>
+  <p class="lead">All of these are free. All of them are enough to get your first product built and listed.</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="card-num">01</div>
+      <h3>Canva</h3>
+      <p>Design your product cover, build your PDF guide, and create any other graphics. The free plan has everything you need to look professional.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">02</div>
+      <h3>Notion</h3>
+      <p>Build Notion templates and share them via a duplicatable link. The free plan lets you create and distribute any kind of template product.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">03</div>
+      <h3>Loom</h3>
+      <p>Record your screen and face for video-style products. The free tier gives you more than enough recording time to build a basic course.</p>
+    </div>
+    <div class="card">
+      <div class="card-num">04</div>
+      <h3>ChatGPT</h3>
+      <p>Use it to write product descriptions, build out prompt packs, outline your guide, or brainstorm product ideas in a fraction of the usual time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>2025 &mdash; Earn on Whop Guide &nbsp;&middot;&nbsp; Digital product &nbsp;&middot;&nbsp; All rights reserved</p>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const delay = parseInt(entry.target.dataset.delay || 0);
+        setTimeout(() => entry.target.classList.add('visible'), delay);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.tl-item, .card, .check-item').forEach((el, i) => {
+    el.dataset.delay = (i % 4) * 90;
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
